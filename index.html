@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مِفتاحُ العربية — La Clé de l'arabe · Tome 1 de Médine</title>
+  <meta name="description" content="Jeu bilingue français / arabe pour apprendre et réviser la grammaire (42 règles) et le vocabulaire du Tome 1 de la méthode de Médine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23090a0c'/%3E%3Cpath d='M20 44V20h8a8 8 0 010 16h-8' fill='none' stroke='%23d4af37' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M40 20v24M40 32h10' fill='none' stroke='%23d4af37' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="pattern-bg" aria-hidden="true"></div>
+  <div class="glow glow--one" aria-hidden="true"></div>
+  <div class="glow glow--two" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#app">Aller au contenu</a>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#/" data-nav="home" aria-label="مفتاح العربية — La Clé de l'arabe, accueil">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img">
+          <path d="M18 46V18h9a9 9 0 010 18h-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M40 18v28M40 32h12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__ar" lang="ar" dir="rtl">مِفتاحُ العربية</span>
+        <span class="brand__fr">La Clé de l'arabe</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#/play" data-nav="play"><span data-i18n="nav.play">Jouer</span></a>
+      <a href="#/atelier" data-nav="atelier"><span data-i18n="nav.atelier">Atelier</span></a>
+      <a href="#/codex" data-nav="codex"><span data-i18n="nav.codex">Codex</span></a>
+      <a href="#/lexique" data-nav="lexique"><span data-i18n="nav.lexique">Lexique</span></a>
+      <a href="#/leaderboard" data-nav="leaderboard"><span data-i18n="nav.leaderboard">Classement</span></a>
+      <a href="#/about" data-nav="about"><span data-i18n="nav.about">À propos</span></a>
+    </nav>
+
+      <div class="header-tools">
+        <a class="account-link" href="#/account" data-nav="account" aria-label="Compte">
+          <span class="account-link__avatar" aria-hidden="true">◌</span><span data-i18n="nav.account">Compte</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Langue d'affichage">
+        <button type="button" data-lang="dual" class="is-active">FR&nbsp;·&nbsp;ع</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="ar">ع</button>
+      </div>
+      <button class="icon-btn" id="soundToggle" type="button" aria-pressed="false" title="Sons">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="sound-wave" d="M16 8.5a4.5 4.5 0 010 7M18.5 6a8 8 0 010 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation mobile">
+    <a href="#/" data-nav="home"><span aria-hidden="true">◈</span><span data-i18n="nav.home">Accueil</span></a>
+    <a href="#/play" data-nav="play"><span aria-hidden="true">◎</span><span data-i18n="nav.play">Jouer</span></a>
+    <a href="#/codex" data-nav="codex"><span aria-hidden="true">❖</span><span data-i18n="nav.codex">Codex</span></a>
+    <a href="#/lexique" data-nav="lexique"><span aria-hidden="true">✎</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="#/atelier" data-nav="atelier"><span aria-hidden="true">✦</span><span data-i18n="nav.atelier">Atelier</span></a>
+    <a href="#/account" data-nav="account"><span aria-hidden="true">◌</span><span data-i18n="nav.account">Compte</span></a>
+  </nav>
+
+  <footer class="site-footer">
+    <p class="site-footer__dua" lang="ar" dir="rtl">اللَّهُمَّ عَلِّمْنَا مَا يَنْفَعُنَا، وَانْفَعْنَا بِمَا عَلَّمْتَنَا، وَزِدْنَا عِلْمًا</p>
+    <p><span dir="rtl" lang="ar">مِفتاحُ العربية</span> · <span lang="fr">La Clé de l'arabe — Tome 1 de Médine</span></p>
+    <p><span data-i18n="footer.note">Contenu issu du Tome 1 et des 42 fiches de grammaire</span></p>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal" class="modal" hidden></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data/regles.js"></script>
+  <script src="assets/js/data/lexique.js"></script>
+  <script src="assets/js/data/questions.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/cloud.js"></script>
+  <script src="assets/js/view.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
