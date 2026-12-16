@@ -8,7 +8,9 @@
   "use strict";
 
   const CFG = window.NH_CONFIG || {};
-  const SDK_URL = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+  /* Version épinglée + empreinte SRI : le SDK ne peut pas être remplacé côté CDN */
+  const SDK_URL = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1";
+  const SDK_SRI = "sha384-V+KTTH5qFQ2FKXkwDJbJkd5KhuoOBeWMCGwL6IS/ahG129RyLqS6OGJVfo2DPCyJ";
   const META_KEY = "nh.cloud.v1";
   const TABLE = "progress";
 
@@ -112,6 +114,8 @@
       if (window.supabase && window.supabase.createClient) { resolve(); return; }
       const s = document.createElement("script");
       s.src = SDK_URL;
+      s.integrity = SDK_SRI;
+      s.crossOrigin = "anonymous";
       s.async = true;
       s.onload = function () { resolve(); };
       s.onerror = function () { reject(new Error("sdk")); };
